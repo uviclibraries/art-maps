@@ -17,9 +17,15 @@ An art map is a map that combines wayfinding or geospatial/mapping data with art
 
 A pictoral map, for example, is a type of an art map that emphasizes artistic impression over location precision. 
 
-<img src="images/artmaps-introduction-01.png" style="width:100%;" alt="vein anatmoy figure over map of North America"> 
+<img src="images/artmaps-introduction-01.png" style="width:100%;" alt="vein anatomy figure over map of North America"> 
 
-Image by Augustus F. McKay, http://www.wdl.org/en/item/6770/, Public Domain, https://commons.wikimedia.org/w/index.php?curid=27470915
+Image from [Wikimedia](https://commons.wikimedia.org/w/index.php?curid=27470915). 
+
+Some approaches to maps already blend esthetics with geospatial practicality, such as these examples of carved Inuit maps of Kalaallit Nunaat (Greenland), which are tactile marine wayfinding tools used to navigate shorelines.
+
+<img src="https://decolonialatlas.wordpress.com/2016/04/12/inuit-cartography/" style="width:100%;" alt="carved Inuit maps of Kalaallit Nunaat (Greenland)"> 
+
+Image from [The Decolonial Atlas webiste](https://decolonialatlas.wordpress.com/2016/04/12/inuit-cartography/). 
 
 ## Why make art maps?
 
