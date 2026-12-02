@@ -13,7 +13,7 @@ nav_order: 1
 
 ## What is an art map? 
 
-An art map is a map that combines geospatial, or mapping, data and artistic interpretation. 
+An art map is a map that combines wayfinding or geospatial/mapping data with artistic interpretations. 
 
 A pictoral map, for example, is a type of an art map that emphasizes artistic impression over location precision. 
 
@@ -23,11 +23,11 @@ Image by Augustus F. McKay, http://www.wdl.org/en/item/6770/, Public Domain, htt
 
 ## Why make art maps?
 
-Making art maps is a fun way to combine geospatial information and creative practices. 
+Making art maps is a fun way to combine geospatial and wayfinding information and creative practices. 
 
 Depending on how you make them, art maps can teach us to see and use geospatial tools and related technologies in new ways. 
 
-This workshop's module on making art maps out of laser cut plywood, for example,teaches you about how to work with Scalable Vector Graphic (SVG) files, digital mapping resources, and how to produce an output file suitable for laser cutting. 
+This workshop's module on making art maps out of laser cut plywood, for example, teaches you about how to work with Scalable Vector Graphic (SVG) files, digital mapping resources, and how to produce an output file suitable for laser cutting. 
 
 <img src="images/artmaps-introduction-02.png" style="width:100%;" alt="laser cut art map of Clayoquot or Stubbs Island"> 
 
@@ -42,15 +42,16 @@ In this workshop, you will **learn about the following:**
 - laser cutting (if you complete the laser cutting module)
 
 In this workshop, you will **learn to do the following:** 
-- identify the differences between accurate geospatial maps and art maps 
+- identify the differences between accurate geospatial maps and art maps
+- use online 
 - use Inkscape to create and edit an SVG file from a digital image
 - create an SVG image file suitable for laser cutting at the DSC (laser cutting module)
 - choose the appropriate types of plywood for your laser cut art map (laser cutting module)
 
 ## Choose your art map options
 
-In the coming years, we intend to create modules on making art maps in a variety of ways, from analogue and digital collage to 3D printing, and other creative options. 
+In time, we will create modules on making art maps in a variety of ways, from analogue and digital collage to 3D printing, and other creative fun. 
 
-To get our art map workshop modules started, we offer a module on making laser cut maps—a process we get asked about regularly. 
+To get our art map workshop modules underway, we begin with a module on making laser cut maps—a process we get asked about regularly. 
  
 [NEXT STEP: Pre-Workshop Activities](pre-workshop.html){: .btn .btn-blue }
