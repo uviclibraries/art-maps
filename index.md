@@ -23,7 +23,7 @@ Image from [Wikimedia](https://commons.wikimedia.org/w/index.php?curid=27470915)
 
 Some approaches to maps already blend esthetics with geospatial practicality, such as these examples of carved Inuit maps of Kalaallit Nunaat (Greenland), which are tactile marine wayfinding tools used to navigate shorelines.
 
-<img src="https://decolonialatlas.wordpress.com/2016/04/12/inuit-cartography/" style="width:100%;" alt="carved Inuit maps of Kalaallit Nunaat (Greenland)"> 
+<img src="https://decolonialatlas.wordpress.com/wp-content/uploads/2016/04/inuitcartography.jpg" style="width:100%;" alt="carved Inuit maps of Kalaallit Nunaat (Greenland)"> 
 
 Image from [The Decolonial Atlas website](https://decolonialatlas.wordpress.com/2016/04/12/inuit-cartography/). 
 
