@@ -41,7 +41,7 @@ Depending on how you make them, art maps can teach us to see and use geospatial 
 
 This workshop's module on making art maps out of laser cut plywood, for example, teaches you about how to work with Scalable Vector Graphic (SVG) files, digital mapping resources, and how to produce an output file suitable for laser cutting. 
 
-<img src="images/artmaps-introduction-02.png" style="width:100%;" alt="laser cut art map of Clayoquot or Stubbs Island"> 
+<img src="images/artmaps-introduction-02.png" style="width:90%;" alt="laser cut art map of Clayoquot or Stubbs Island"> 
 
 A laser cut art map of Clayoquot or Stubbs Island (Nuu-chah-nulth Territory) eel grass boundary (bottom layer), forshore (middle layer), and treed landscape (top layer). 
 
