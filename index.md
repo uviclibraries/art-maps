@@ -37,13 +37,15 @@ Other maps use art to describe our connections to place in different ways, like 
 
 Making art maps is a fun way to combine geospatial and wayfinding information and creative practices. 
 
-Depending on how you make them, art maps can teach us to see and use geospatial tools and related technologies in new ways. 
+Depending on how you make them, art maps can teach us to see and use geospatial tools and related technologies in new ways. They can also get us to think differently about the concept of "maps." For example, illustrator Aaron Meshon, in "Vancouver Baby," imagines what it might look like to have a giant baby, like Godzilla, attack a map drawing of the city of Vancouver. 
 
-This workshop's module on making art maps out of laser cut plywood, for example, teaches you about how to work with Scalable Vector Graphic (SVG) files, digital mapping resources, and how to produce an output file suitable for laser cutting. 
+<img src="images/artmaps-introduction-03.png" style="width:90%;" alt="hand drawn black and white map depciting nets, birds, and water cycles"> 
 
-<img src="images/artmaps-introduction-02.png" style="width:90%;" alt="laser cut art map of Clayoquot or Stubbs Island"> 
+<small>Image from _An Atlas of Radical Cartography_, [UVic Libray collections](https://search.library.uvic.ca/permalink/01VIC_INST/1u2tr8p/alma9917189223807291).</small> 
 
-A laser cut art map of Clayoquot or Stubbs Island (Nuu-chah-nulth Territory) eel grass boundary (bottom layer), forshore (middle layer), and treed landscape (top layer). 
+Art maps get us to think outside cartographic conventions in new ways.
+
+
 
 ## Learning objectives
 
