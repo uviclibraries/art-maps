@@ -17,19 +17,19 @@ An art map is a map that combines wayfinding or geospatial/mapping data with art
 
 A pictoral map, for example, is a type of an art map that emphasizes artistic impression over location precision. 
 
-<img src="images/artmaps-introduction-01.png" style="width:100%;" alt="vein anatomy figure over map of North America"> 
+<img src="images/artmaps-introduction-01.png" style="width:90%;" alt="vein anatomy figure over map of North America"> 
 
 <small>Image from [Wikimedia](https://commons.wikimedia.org/w/index.php?curid=27470915).</small>
 
 Some approaches to maps already blend esthetics with geospatial practicality, such as these examples of carved Inuit maps of Kalaallit Nunaat (Greenland), which are tactile marine wayfinding tools used to navigate shorelines.
 
-<img src="https://decolonialatlas.wordpress.com/wp-content/uploads/2016/04/inuitcartography.jpg" style="width:100%;" alt="carved Inuit maps of Kalaallit Nunaat (Greenland)"> 
+<img src="https://decolonialatlas.wordpress.com/wp-content/uploads/2016/04/inuitcartography.jpg" style="width:90%;" alt="carved Inuit maps of Kalaallit Nunaat (Greenland)"> 
 
 <small>Image from [The Decolonial Atlas website](https://decolonialatlas.wordpress.com/2016/04/12/inuit-cartography/).</small> 
 
 Other maps use art to describe our connections to place in different ways, like this map by Jane Tsong, which is a hand drawn interpretative map called "the los angeles water cycle: the way it is, and not the way it should and one day be...." 
 
-<img src="images/artmaps-introduction-03.png" style="width:100%;" alt="hand drawn black and white map depciting nets, birds, and water cycles"> 
+<img src="images/artmaps-introduction-03.png" style="width:90%;" alt="hand drawn black and white map depciting nets, birds, and water cycles"> 
 
 <small>Image from _An Atlas of Radical Cartography_, [UVic Libray collections](https://search.library.uvic.ca/permalink/01VIC_INST/1u2tr8p/alma9917189223807291).</small> 
 
