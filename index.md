@@ -27,6 +27,12 @@ Some approaches to maps already blend esthetics with geospatial practicality, su
 
 <small>Image from [The Decolonial Atlas website](https://decolonialatlas.wordpress.com/2016/04/12/inuit-cartography/).</small> 
 
+Other maps use art to describe our connections to place in different ways, like this map by Jane Tsong, which is a hand drawn interpretative map called "the los angeles water cycle: the way it is, and not the way it should and one day be...." 
+
+<img src="images/artmaps-introduction-03.png" style="width:100%;" alt="hand drawn black and white map depciting nets, birds, and water cycles"> 
+
+<small>Image from _An Atlas of Radical Cartography_, [UVic Libray collections](https://search.library.uvic.ca/permalink/01VIC_INST/1u2tr8p/alma9917189223807291).</small> 
+
 ## Why make art maps?
 
 Making art maps is a fun way to combine geospatial and wayfinding information and creative practices. 
