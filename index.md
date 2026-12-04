@@ -7,9 +7,9 @@ nav_order: 1
 
 # Make Art Maps
 
-- Pre-workshop activities: 00 min 
-- Introductory presentation: 00 min
-- Hands-on activities: 00-00 min
+- Pre-workshop activities: 15 min 
+- Introductory presentation (in-person workshop, only): 10 min
+- Hands-on activities: 60-90 min
 
 ## What is an art map? 
 
