@@ -9,7 +9,7 @@ has_toc: true
 
 Welcome to the laser cut art maps module! 
 
-**This workshop is designed for beginners**, and it is intended to teach you basic some principles that you can build on later to create more complex art maps.  
+**This workshop is designed for beginners**, and it is intended to teach you basic some principles that you can build on later to create more complex laser cut art maps.  
 
 Here, **you will learn how to create a basic laser cut shape from an online map**. 
 
