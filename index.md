@@ -37,15 +37,13 @@ Other maps use art to describe our connections to place in different ways, like 
 
 Making art maps is a fun way to combine geospatial and wayfinding information and creative practices. 
 
-Depending on how you make them, art maps can teach us to see and use geospatial tools and related technologies in new ways. They can also get us to think differently about the concept of "maps." For example, illustrator Aaron Meshon, in "Vancouver Baby," imagines what it might look like to have a giant baby, like Godzilla, attack a map drawing of the city of Vancouver. 
+Depending on how you make them, art maps can teach us to see and use geospatial conventions and related technologies differently. Art maps also blend and bend artistic and spatial norms in new ways. 
+
+For example, illustrator Aaron Meshon, in "Vancouver Baby," imagines what it might look like to have a giant baby, like Godzilla, attack a map drawing of the city of Vancouver. 
 
 <img src="images/artmaps-intro-03.png" style="width:90%;" alt="colourful print of giant baby looming over Vancouver"> 
 
 <small>Image by [Aaron Meshon](https://www.aaronmeshon.com/), 2004, used with permission. See more of Aaron's amazing maps, [here](https://www.aaronmeshon.com/maps).</small> 
-
-Art maps get us to think outside cartographic conventions in new ways.
-
-
 
 ## Learning objectives
 
