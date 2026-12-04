@@ -17,7 +17,7 @@ An art map is a map that combines wayfinding or geospatial/mapping data with art
 
 A pictoral map, for example, is a type of an art map that emphasizes artistic impression over location precision. 
 
-<img src="images/artmaps-introduction-01.png" style="width:90%;" alt="vein anatomy figure over map of North America"> 
+<img src="images/artmaps-intro-01.png" style="width:90%;" alt="vein anatomy figure over map of North America"> 
 
 <small>Image from [Wikimedia](https://commons.wikimedia.org/w/index.php?curid=27470915).</small>
 
@@ -29,7 +29,7 @@ Some approaches to maps already blend esthetics with geospatial practicality, su
 
 Other maps use art to describe our connections to place in different ways, like this map by Jane Tsong, which is a hand drawn interpretative map called "the los angeles water cycle: the way it is, and not the way it should and one day be...." 
 
-<img src="images/artmaps-introduction-03.png" style="width:90%;" alt="hand drawn black and white map depciting nets, birds, and water cycles"> 
+<img src="images/artmaps-intro-02.png" style="width:90%;" alt="hand drawn black and white map depciting nets, birds, and water cycles"> 
 
 <small>Image from _An Atlas of Radical Cartography_, [UVic Library collections](https://search.library.uvic.ca/permalink/01VIC_INST/1u2tr8p/alma9917189223807291).</small> 
 
@@ -39,9 +39,9 @@ Making art maps is a fun way to combine geospatial and wayfinding information an
 
 Depending on how you make them, art maps can teach us to see and use geospatial tools and related technologies in new ways. They can also get us to think differently about the concept of "maps." For example, illustrator Aaron Meshon, in "Vancouver Baby," imagines what it might look like to have a giant baby, like Godzilla, attack a map drawing of the city of Vancouver. 
 
-<img src="images/artmaps-introduction-03.png" style="width:90%;" alt="hand drawn black and white map depciting nets, birds, and water cycles"> 
+<img src="images/artmaps-intro-03.png" style="width:90%;" alt="colourful print of giant baby looming over Vancouver"> 
 
-<small>Image from _An Atlas of Radical Cartography_, [UVic Library collections](https://search.library.uvic.ca/permalink/01VIC_INST/1u2tr8p/alma9917189223807291).</small> 
+<small>Image by [Aaron Meshon](https://www.aaronmeshon.com/), 2004, used with permission. See more of Aaron's amazing maps, [here](https://www.aaronmeshon.com/maps).</small> 
 
 Art maps get us to think outside cartographic conventions in new ways.
 
