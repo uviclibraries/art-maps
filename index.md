@@ -31,7 +31,7 @@ Other maps use art to describe our connections to place in different ways, like 
 
 <img src="images/artmaps-introduction-03.png" style="width:90%;" alt="hand drawn black and white map depciting nets, birds, and water cycles"> 
 
-<small>Image from _An Atlas of Radical Cartography_, [UVic Libray collections](https://search.library.uvic.ca/permalink/01VIC_INST/1u2tr8p/alma9917189223807291).</small> 
+<small>Image from _An Atlas of Radical Cartography_, [UVic Library collections](https://search.library.uvic.ca/permalink/01VIC_INST/1u2tr8p/alma9917189223807291).</small> 
 
 ## Why make art maps?
 
@@ -41,7 +41,7 @@ Depending on how you make them, art maps can teach us to see and use geospatial 
 
 <img src="images/artmaps-introduction-03.png" style="width:90%;" alt="hand drawn black and white map depciting nets, birds, and water cycles"> 
 
-<small>Image from _An Atlas of Radical Cartography_, [UVic Libray collections](https://search.library.uvic.ca/permalink/01VIC_INST/1u2tr8p/alma9917189223807291).</small> 
+<small>Image from _An Atlas of Radical Cartography_, [UVic Library collections](https://search.library.uvic.ca/permalink/01VIC_INST/1u2tr8p/alma9917189223807291).</small> 
 
 Art maps get us to think outside cartographic conventions in new ways.
 
