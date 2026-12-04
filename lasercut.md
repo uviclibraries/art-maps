@@ -27,14 +27,14 @@ Once you get more skilled with the process, you can go in to create more complex
 
 To get your laser cut art maps journey started, this workshop walks you through the steps to make a basic laser cut shape of a landscape area or feature of your choice. 
 
-Take your time, read the steps carefully, and let your instructor(s) know if you run into any snags. 
+**Take your time, read the steps carefully, and let your instructor(s) know if you run into any snags.**
 
-If you are doing this workshop alone, and anything is unclear, you can contact us through the [Contact us form on this page](https://www.uvic.ca/library/visit-and-contact/mearns-mcpherson-library/digital-scholarship-commons/consultations/index.php) and we will get back to you (during business hours) as soon as possible. 
+If you are doing this workshop alone, and anything is unclear, you can **contact us through the [Contact us form on this page](https://www.uvic.ca/library/visit-and-contact/mearns-mcpherson-library/digital-scholarship-commons/consultations/index.php)** and we will get back to you (during business hours) as soon as possible. 
 
-Happy making 😄  
+**Happy making 😄**
 
 
-<sup>*</sup>Note that ŚAḴETSES is the SENĆOŦEN name for Brown Ridge only, on Saturna Island, and that other parts of this island have different names. See the [SENĆOŦEN Place Names and Reef Nets Sites](https://wsanec.com/history-territory/#territory) map for more. 
+<sup>*</sup><small>Note that ŚAḴETSES is the SENĆOŦEN name for Brown Ridge only, on Saturna Island, and that other parts of this island have different SENĆOŦEN names. See the [SENĆOŦEN Place Names and Reef Nets Sites](https://wsanec.com/history-territory/#territory) map for more.</small> 
 
 
 
