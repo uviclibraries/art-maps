@@ -1,8 +1,8 @@
----
+<!-- ---
 layout: default
 title: Self-Directed Introduction
 nav_order: 3
----
+--- -->
 # Introduction for Self-Directed Learners
 
 - **MAKE SURE to title the next and following activities** in the following format: "**1-Next Activity**" & "**2-Second Activity**".
