@@ -5,11 +5,15 @@ nav_order: 3
 parent: Laser Cut Art Maps
 customjs: http://code.jquery.com/jquery-1.4.2.min.js
 ---
-# Keychain Activity 
+# Select topography 
 
 <img src="images/artmaps-lasercut-topo-1.png" style="float:right;width:400px;padding-left:2%;" alt="Topo Maps landing page">
 
-This section of the workshop teaches you how to use a free online mapping tool called **Topo Maps** to **(1) select a geographic feature** or area, and **(2) prepare an output image** file to import into Inkscape. 
+This section of the workshop teaches you how to use a free online mapping tool called **Topo Maps** to **(1) select a geographic feature**, or topography, and **(2) prepare an output image** file to import into Inkscape. 
+
+## Introduction
+
+Topo Maps uses an interface that will be familiar to anyone who has used other digital maps. You can use Topo Maps to search for locations, drag around and zoom in on an area, or rotate your view, and change your view angle. 
 
 <script>  
 
