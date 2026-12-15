@@ -22,4 +22,4 @@ Laser cutting art maps requires that you (1) create your map in Inkscape (a no-c
 
     > **NOTE** that if you are using a UVic-administered machine, e.g. a work laptop, you will require UVic Systems to install Inkscape for you. Email helpdesk@uvic.ca to request this service.
 
-[NEXT STEP: Introduction to Hands-On Activities](activities-intro.html){: .btn .btn-blue }
+[NEXT STEP: Laser cut art maps](lasercut.html){: .btn .btn-blue }
