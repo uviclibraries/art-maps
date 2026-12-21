@@ -22,7 +22,7 @@ Topo Maps is an online map service and interface, like Google Maps.
 
 Topo Maps is free to use, and it seems to be maintained by one developer. We find that some of its features work better than others. Thankfully, one thing it does well is customized [contour lines](https://simple.wikipedia.org/wiki/Contour_line). We will use these contour lines to trace outlines of the feautres we want to laser cut. 
 
-The **overall process** is to select some geography you want to laser cut, then make an image of that selection. Then, we import that map image into Inkscape—a free image editing program. In Inkscape, we prepare an image that can then be sent to the DSC for laser cutting. 
+The **overall process** is to select some area of the map you want to laser cut, then make an image of that selection. Then, we import that map image into Inkscape—a free image editing program. In Inkscape, we prepare that image so it can be sent to the DSC for laser cutting. 
 
 Let's get started...
 
