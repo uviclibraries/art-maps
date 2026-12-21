@@ -51,7 +51,7 @@ The overall learning objective for all the modules is intentionally simple: to l
 
 Learning objectives vary, depending on which module you complete...
 
-### Module 1: laser cut art maps
+### [Module 1: laser cut art maps](lasercut.html)
 
 In this workshop, you will **learn about the following:** 
 - some online map tools that emphasize [contour lines, or isolines](https://en.wikipedia.org/wiki/Contour_line) 
