@@ -47,12 +47,13 @@ For example, illustrator Aaron Meshon, in "Vancouver Baby," imagines what it mig
 
 ## Learning objectives
 
-Learning objectives vary, depending on which module you complete. The overall learning objective for all the modules is intentionally simple: to learn about the art maps as a concept and choose to a module or modules that inpsires your creativity!
+The overall learning objective for all the modules is intentionally simple: to learn about art maps as a concept and to choose a module that inpsires your creativity!
+
+Learning objectives vary, depending on which module you complete...
 
 ### Module 1: laser cut art maps
 
 In this workshop, you will **learn about the following:** 
-
 - some online map tools that emphasize [contour lines, or isolines](https://en.wikipedia.org/wiki/Contour_line) 
 - Inkscape: a free, cross-platform image editing program
 - laser cutting jobs at the [Digital Scholarship Commons](https://libguides.uvic.ca/laser) (DSC)
