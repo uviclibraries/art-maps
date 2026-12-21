@@ -47,18 +47,22 @@ For example, illustrator Aaron Meshon, in "Vancouver Baby," imagines what it mig
 
 ## Learning objectives
 
+Learning objectives vary, depending on which module you complete. The overall learning objective for all the modules is intentionally simple: to learn about the art maps as a concept and choose to a module or modules that inpsires your creativity!
+
+### Module 1: laser cut art maps
+
 In this workshop, you will **learn about the following:** 
-- different kinds of art maps
-- some of the tools and options to choose from when making your own art map
+
+- some online map tools that emphasize [contour lines, or isolines](https://en.wikipedia.org/wiki/Contour_line) 
 - Inkscape: a free, cross-platform image editing program
-- laser cutting (if you complete the laser cutting module)
+- laser cutting jobs at the [Digital Scholarship Commons](https://libguides.uvic.ca/laser) (DSC)
 
 In this workshop, you will **learn to do the following:** 
 - identify the differences between accurate geospatial maps and art maps
-- use online 
-- use Inkscape to create and edit an SVG file from a digital image
-- create an SVG image file suitable for laser cutting at the DSC (laser cutting module)
-- choose the appropriate types of plywood for your laser cut art map (laser cutting module)
+- use online map tools to select an area, region, or feature to laser cut at the DSC
+- use Inkscape to create and edit an SVG file from a [raster digital image](https://en.wikipedia.org/wiki/Raster_graphics)
+- prepare an SVG image file suitable for laser cutting at the DSC
+- choose appropriate types of plywood for your laser cut art maps
 
 ## Choose your art map options
 
