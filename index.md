@@ -5,7 +5,7 @@ nav_order: 1
 ---
 <img src="images/artmaps-logo-small.png" style="float:right;width:180px;" alt="circular image of laser cut map">
 
-# Make Art Maps
+# Make art maps
 
 - Pre-workshop activities: 15 min 
 - Introductory presentation (in-person workshop, only): 10 min
@@ -52,7 +52,7 @@ The overall learning objective for all the modules is intentionally simple: to l
 Learning objectives vary, depending on which module you complete...
 
 ### [Module 1: laser cut art maps](lasercut.html)
-
+<br>
 In this workshop, you will **learn about the following:** 
 - some online map tools that emphasize [contour lines, or isolines](https://en.wikipedia.org/wiki/Contour_line) 
 - Inkscape: a free, cross-platform image editing program
