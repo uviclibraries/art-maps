@@ -43,7 +43,7 @@ For example, illustrator Aaron Meshon, in "Vancouver Baby," imagines what it mig
 
 <img src="images/artmaps-intro-03.png" style="width:90%;" alt="colourful print of giant baby looming over Vancouver"> 
 
-<small>Image by [Aaron Meshon](https://www.aaronmeshon.com/), 2004, used with permission. See more of Aaron's amazing maps, [here](https://www.aaronmeshon.com/maps).</small> 
+<small>Image by [Aaron Meshon](https://www.aaronmeshon.com/), 2004, used with permission. See more of Aaron's amazing maps [here](https://www.aaronmeshon.com/maps).</small> 
 
 ## Learning objectives
 
